@@ -4,6 +4,6 @@ GOTIT for “Gene Occurrence and Taxa in Integrative Taxonomy” is a flexible a
 
 As experienced by the designers of the GOTIT project, the tool enhances productivity at various steps of a laboratory's workflow, including research project design, sampling implementation and gap analyzing, species identification, DNA sequencing, information sharing, and contributing data to global biodiversity facilities.
 
-GOTIT project is evolving: see the main upcoming developments in the ROADMAP
+GOTIT project is evolving: see the main upcoming developments in the ROADMAP [[ROADMAP |ROADMAP]]
 
 GOTIT project was initially submitted for publication as version 1.1.0 on March 2019:  see the project history in section RELEASES
