@@ -1,4 +1,4 @@
-# 24/07/2019 : release -1.1.1
+# 22/07/2019 : release -1.1.1
 
 Second release deposited to Github and submitted for revision in Methods in Ecology and Evolution
 
