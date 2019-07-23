@@ -11,8 +11,8 @@ Integrating additional map layouts to visualize species distribution.
 - Development of a scripting API for R to enable users to do custom data analysis using R and advanced users to implement reusable analysis pipelines.
 
 
-## Database
+## Database and Code
 
-- Translating French naming of database tables and fields to English to facilitate customized SQL queries and development by third-parties.
+- Progressively advancing the English naming of database objects (table and field names) and code items (entity, variable, parameter, controller, function) to facilitate customized SQL queries and development by third-parties.
 - Linking species taxa to first- description literature for tracing back original species descriptions.
 - Insert additional fields for enabling queries of type localities and type specimens
