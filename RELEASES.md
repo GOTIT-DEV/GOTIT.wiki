@@ -1,8 +1,16 @@
+# 11/10/2019 : release - 1.1.2
+
+- fixed issue #1 : "bad selected country value when you add a new municipality from an existing site form"
+- include the last version of the bundle SpeciesSearchBundle v1.1 with leaflet maps
+- update font-awesome to v5
+- update documentation GOTIT_install.pdf and file vocabulary_gotit1-1.csv
+- update SpeciesSearchBundle & GOTIT to accept code of Valid status sequences like VALID% 
+
 # 22/07/2019 : release -1.1.1
 
 Second release deposited to Github and submitted for revision in Methods in Ecology and Evolution
 
--	Adding a scrolling list for the ‘parent’ field in the vocabulary forms
+-       Adding a scrolling list for the ‘parent’ field in the vocabulary forms
 -	Modification of the code for better integrating YES/NO (0/1) fields in forms (i.e. forms ‘Sampling’ and ‘Specimen lot’)
 -	Bug fixed in the self-generation of the Sample code
 -	Improved integration of English labels for qualifying the precision of dates (MONTH, YEAR, DAY, NOT KNOWN)
