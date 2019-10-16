@@ -1,6 +1,6 @@
 # 11/10/2019 : release - 1.1.2
 
-- fixed issue #1 : "bad selected country value when you add a new municipality from an existing site form"
+- fixed issue : "bad selected country value when you add a new municipality from an existing site form"
 - include the last version of the bundle SpeciesSearchBundle v1.1 with leaflet maps
 - update font-awesome to v5
 - update documentation GOTIT_install.pdf and file vocabulary_gotit1-1.csv
