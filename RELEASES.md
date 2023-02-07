@@ -1,3 +1,8 @@
+# 07/02/2023 : release - 2.2.0
+
+- update for PHP8 and Symf5.4LTS 
+- fixed issue : bug in site form 
+
 # 11/10/2019 : release - 1.1.2
 
 - fixed issue : "bad selected country value when you add a new municipality from an existing site form"
