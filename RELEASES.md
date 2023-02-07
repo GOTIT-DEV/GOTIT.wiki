@@ -1,7 +1,7 @@
 # 07/02/2023 : release - 2.2.0
 
 - update web application for PHP8 and Symf5.4LTS 
-- fixed the bug of the Site form: pb of validation of the form when changing the fields: Country and Municipalities
+- fixed the bug of the Site form: problem of validation of the form when changing the fields: Country and Municipalities
 - fixed the bug in the Sampling form during the automatic generation of the Collection code
 - change of the label "Etat / Status" to "To be processed / To be processed" for Collections and Batches.
 - change status of the "individual molecular code" Required field to Non-Required in the Individual form.
