@@ -3,7 +3,7 @@
 - upgrade web application for PHP8 and Symf5.4LTS 
 - fixed the bug of the Site form: problem of validation of the form when changing the fields: Country and Municipalities
 - fixed the bug in the Sampling form during the automatic generation of the Collection code
-- change of the label "Etat / Status" to "To be processed / To be processed" for Collections and Batches.
+- change the label "Etat / Status" to "To be processed / To be processed" in Sampling and Biological material forms.
 - change status of the "individual molecular code" Required field to None-Required in the Individual form.
 - prohibition of the 'space' and $ characters (in creation and edit mode) for the Vocabulary Code.
 - hide delete button in show or disabled context
